@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Campus Voice Assistant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-icon">🎓</span><span>Campus Voice</span></div>
+    <span class="tag">Student assistant</span>
+  </header>
+
+  <main class="container">
+    <section class="welcome">
+      <p class="eyebrow">YOUR COLLEGE, ORGANIZED</p>
+      <h1>Hi, student! 👋</h1>
+      <p>Ask about assignments, exams and your study schedule. Just speak naturally.</p>
+    </section>
+
+    <section class="assistant card">
+      <div class="assistant-heading">
+        <div>
+          <p class="eyebrow">VOICE ASSISTANT</p>
+          <h2>How can I help you?</h2>
+        </div>
+        <span class="online"><i></i> Ready</span>
+      </div>
+      <div class="language-row">
+        <label for="language">Voice language</label>
+        <select id="language">
+          <option value="en-IN">English (India)</option>
+          <option value="hi-IN">Hindi</option>
+        </select>
+      </div>
+      <button id="micButton" class="mic-button" type="button" aria-label="Start voice input">
+        <span>🎙️</span>
+      </button>
+      <p id="micStatus" class="mic-status" aria-live="polite">Tap the microphone and ask a question</p>
+      <div class="or-divider"><span>OR TYPE YOUR QUESTION</span></div>
+      <form id="askForm" class="ask-form">
+        <input id="questionInput" type="text" placeholder="e.g. What assignments are due this week?" autocomplete="off">
+        <button type="submit">Ask</button>
+      </form>
+      <div class="suggestions">
+        <button class="suggestion" data-question="What assignments are due this week?">📚 Assignments this week</button>
+        <button class="suggestion" data-question="When is my next exam?">📝 Next exam</button>
+        <button class="suggestion" data-question="What is my study plan today?">📅 Today's study plan</button>
+      </div>
+    </section>
+      
+<section class="response-card">
+  <h2>My Personal Assignments</h2>
+  <p>Add your own assignments and track your deadlines.</p>
+
+  <form id="assignmentForm">
+    <input id="assignmentSubject" placeholder="Subject (e.g. Python)" required>
+    <input id="assignmentName" placeholder="Assignment name" required>
+    <input id="assignmentDate" type="date" required>
+    <button type="submit">Save Assignment</button>
+  </form>
+
+  <h3>My Task List</h3>
+  <div id="assignmentList"></div>
+</section>
+
+    <section class="response card" aria-live="polite">
+      <div class="section-title"><div><p class="eyebrow">ASSISTANT RESPONSE</p><h2 id="responseTitle">Your answer will appear here</h2></div><span class="sparkle">✦</span></div>
+      <p id="responseText" class="response-text">Try asking about your assignments, upcoming exams or today's study plan.</p>
+      <button id="speakButton" class="speak-button" type="button" disabled>🔊 Read answer aloud</button>
+    </section>
+
+    <section class="bottom-grid">
+      <article class="mini-card"><span class="mini-icon">📚</span><strong>2</strong><span>Assignments this week</span></article>
+      <article class="mini-card"><span class="mini-icon">📝</span><strong>1</strong><span>Upcoming exam</span></article>
+      <article class="mini-card"><span class="mini-icon">⏰</span><strong>3</strong><span>Study tasks today</span></article>
+    </section>
+    <p class="disclaimer">Demo prototype · Uses sample college information. Replace the sample data with your own before a real-world launch.</p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

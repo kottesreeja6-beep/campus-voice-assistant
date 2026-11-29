@@ -1,0 +1,61 @@
+:root{font-family:Inter,Segoe UI,Arial,sans-serif;color:#17233c;background:#f4f7fc;font-synthesis:none}
+*{box-sizing:border-box}body{margin:0}.topbar{height:70px;background:#fff;border-bottom:1px solid #e7ecf4;display:flex;align-items:center;justify-content:space-between;padding:0 max(5vw,20px)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px}.brand-icon{background:#e8efff;padding:9px;border-radius:12px}.tag{color:#53627c;background:#f1f4fa;padding:8px 13px;border-radius:30px;font-size:12px;font-weight:700}
+.container{width:min(900px,92%);margin:38px auto 60px}.welcome{margin-bottom:24px}.eyebrow{font-size:11px;letter-spacing:1.5px;font-weight:800;color:#687da6;margin:0 0 8px}.welcome h1{font-size:34px;margin:0 0 8px}.welcome>p:last-child{color:#65718a;margin:0;line-height:1.6}
+.card{background:#fff;border:1px solid #e6ebf4;border-radius:22px;padding:26px;box-shadow:0 12px 35px #1d37600b;margin-bottom:18px}.assistant-heading,.section-title{display:flex;align-items:center;justify-content:space-between}.assistant h2,.response h2{font-size:21px;margin:0}.online{font-size:12px;color:#17845c;background:#e9f8f1;padding:8px 12px;border-radius:30px}.online i{display:inline-block;width:7px;height:7px;border-radius:50%;background:#20b77b;margin-right:5px}
+.language-row{display:flex;align-items:center;gap:12px;margin:22px 0 10px;color:#596782;font-size:13px}.language-row select{border:1px solid #dce3ef;border-radius:9px;padding:8px;background:#fff;color:#26334c}
+.mic-button{display:block;margin:16px auto 10px;width:88px;height:88px;border:0;border-radius:50%;background:linear-gradient(145deg,#3568e8,#664de2);box-shadow:0 9px 22px #4b61d84a;cursor:pointer;color:#fff;font-size:34px;transition:.2s}.mic-button:hover{transform:translateY(-2px)}.mic-button.listening{background:linear-gradient(145deg,#e44d68,#b82c62);animation:pulse 1.2s infinite}.mic-status{text-align:center;color:#69758c;font-size:13px;min-height:20px}
+@keyframes pulse{50%{box-shadow:0 0 0 13px #e44d6820}}.or-divider{display:flex;align-items:center;gap:12px;color:#98a3b6;font-size:10px;letter-spacing:1.2px;font-weight:800;margin:22px 0 13px}.or-divider:before,.or-divider:after{content:"";height:1px;background:#e9edf4;flex:1}
+.ask-form{display:flex;gap:9px}.ask-form input{flex:1;min-width:0;border:1px solid #dce3ef;border-radius:11px;padding:13px;font-size:14px;outline:none}.ask-form input:focus{border-color:#5877e7}.ask-form button,.speak-button{border:0;border-radius:11px;padding:0 20px;background:#263f91;color:#fff;font-weight:700;cursor:pointer}.suggestions{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.suggestion{border:1px solid #e3e9f3;background:#f8faff;color:#40516f;border-radius:30px;padding:9px 12px;font-size:12px;cursor:pointer}.suggestion:hover{background:#edf2ff}
+.sparkle{font-size:24px;color:#6075df}.response-text{color:#586781;line-height:1.7;margin:15px 0}.speak-button{padding:11px 15px;background:#edf2ff;color:#29458f}.speak-button:disabled{opacity:.45;cursor:not-allowed}
+.bottom-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.mini-card{background:#fff;border:1px solid #e6ebf4;border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:6px}.mini-icon{font-size:20px}.mini-card strong{font-size:25px}.mini-card span:last-child{font-size:12px;color:#718099}.disclaimer{text-align:center;color:#8b96a9;font-size:11px;margin-top:22px}
+@media(max-width:600px){.container{margin-top:25px}.welcome h1{font-size:28px}.card{padding:19px}.bottom-grid{grid-template-columns:1fr}.ask-form{flex-direction:column}.ask-form button{padding:12px}.assistant-heading{align-items:flex-start;gap:10px}}
+
+#assignmentForm {
+  display: grid;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+#assignmentForm input {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font: inherit;
+}
+
+#assignmentForm button {
+  padding: 12px;
+  border: 0;
+  border-radius: 10px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.assignment-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  margin-top: 10px;
+  background: #f0f4ff;
+  border-radius: 10px;
+}
+
+.assignment-item button {
+  padding: 7px;
+  border: 0;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.assignment-item .done {
+  background: #d1fae5;
+}
+
+.assignment-item .delete {
+  background: #fee2e2;
+}
